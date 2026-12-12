@@ -1,5 +1,14 @@
 import { describe, expect, it } from "vitest";
 import { asset, resolveVideoSource } from "./media";
+import { profile } from "./data";
+
+describe("CV download", () => {
+  it("serves the CV from the file folder at the root and GitHub Pages sub-path", () => {
+    expect(profile.cv).toBe("file/abdulrasheed-abubakar-cv.pdf");
+    expect(asset(profile.cv, "/")).toBe("/file/abdulrasheed-abubakar-cv.pdf");
+    expect(asset(profile.cv, "/portfolio/")).toBe("/portfolio/file/abdulrasheed-abubakar-cv.pdf");
+  });
+});
 
 describe("project video sources", () => {
   it("serves an uploaded file from the GitHub Pages sub-path", () => {

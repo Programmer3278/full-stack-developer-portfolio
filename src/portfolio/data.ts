@@ -6,7 +6,7 @@ export const profile = {
   email: "aarasheed797@gmail.com",
   phone: "+234 803 278 0335",
   photo: "images/abdul.jpg",
-  cv: "files/abdulrasheed-abubakar-cv.pdf",
+  cv: "file/abdulrasheed-abubakar-cv.pdf",
   github: "https://github.com/Programmer3278",
   linkedin: "https://www.linkedin.com/in/abdulrasheed-abubakar-97a5b82a4",
   intro:
